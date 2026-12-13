@@ -1,7 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
     <PropertyGroup>
-        <TargetFramework>net10.0</TargetFramework>
         <OutputType>Exe</OutputType>
         <ImplicitUsings>enable</ImplicitUsings>
         <Nullable>enable</Nullable>
@@ -17,28 +16,28 @@
     </PropertyGroup>
 
     <ItemGroup>
-        <PackageReference Include="Azure.Core" Version="1.63.0" />
-        <PackageReference Include="coverlet.MTP" Version="10.1.0">
+        <PackageReference Include="Azure.Core" />
+        <PackageReference Include="coverlet.MTP">
             <PrivateAssets>all</PrivateAssets>
         </PackageReference>
-        <PackageReference Include="FluentAssertions" Version="8.11.0" />
-        <PackageReference Include="Microsoft.ApplicationInsights" Version="3.2.0" />
-        <PackageReference Include="Microsoft.Bcl.AsyncInterfaces" Version="10.0.13" />
-        <PackageReference Include="Microsoft.Extensions.Configuration.EnvironmentVariables" Version="10.0.13" />
-        <PackageReference Include="Microsoft.Extensions.Configuration.FileExtensions" Version="10.0.13" />
-        <PackageReference Include="Microsoft.Extensions.Configuration.Json" Version="10.0.13" />
-        <PackageReference Include="Microsoft.Extensions.Hosting.Abstractions" Version="10.0.13" />
-        <PackageReference Include="Microsoft.Extensions.Logging.Configuration" Version="10.0.13" />
-        <PackageReference Include="Microsoft.Identity.Client" Version="4.91.0" />
-        <PackageReference Include="Microsoft.Identity.Client.Extensions.Msal" Version="4.91.0" />
-        <PackageReference Include="Microsoft.IdentityModel.Abstractions" Version="8.23.0" />
-        <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
-        <PackageReference Include="OpenTelemetry" Version="1.19.1" />
-        <PackageReference Include="OpenTelemetry.Api" Version="1.19.1" />
-        <PackageReference Include="OpenTelemetry.Extensions.Hosting" Version="1.19.1" />
-        <PackageReference Include="System.Memory.Data" Version="10.0.13" />
-        <PackageReference Include="System.Security.Cryptography.ProtectedData" Version="10.0.13" />
-        <PackageReference Include="xunit.v3.mtp-v2" Version="4.0.2" />
+        <PackageReference Include="FluentAssertions" />
+        <PackageReference Include="Microsoft.ApplicationInsights" />
+        <PackageReference Include="Microsoft.Bcl.AsyncInterfaces" />
+        <PackageReference Include="Microsoft.Extensions.Configuration.EnvironmentVariables" />
+        <PackageReference Include="Microsoft.Extensions.Configuration.FileExtensions" />
+        <PackageReference Include="Microsoft.Extensions.Configuration.Json" />
+        <PackageReference Include="Microsoft.Extensions.Hosting.Abstractions" />
+        <PackageReference Include="Microsoft.Extensions.Logging.Configuration" />
+        <PackageReference Include="Microsoft.Identity.Client" />
+        <PackageReference Include="Microsoft.Identity.Client.Extensions.Msal" />
+        <PackageReference Include="Microsoft.IdentityModel.Abstractions" />
+        <PackageReference Include="Newtonsoft.Json" />
+        <PackageReference Include="OpenTelemetry" />
+        <PackageReference Include="OpenTelemetry.Api" />
+        <PackageReference Include="OpenTelemetry.Extensions.Hosting" />
+        <PackageReference Include="System.Memory.Data" />
+        <PackageReference Include="System.Security.Cryptography.ProtectedData" />
+        <PackageReference Include="xunit.v3.mtp-v2" />
     </ItemGroup>
 
     <ItemGroup>
@@ -49,7 +48,6 @@
         <ProjectReference Include="..\..\src\Raycynix.Extensions.Configuration\Raycynix.Extensions.Configuration.csproj" />
         <ProjectReference Include="..\..\src\Raycynix.Extensions.Configuration.Abstractions\Raycynix.Extensions.Configuration.Abstractions.csproj" />
         <ProjectReference Include="..\..\src\Raycynix.Extensions.Database.MsSql\Raycynix.Extensions.Database.MsSql.csproj" />
-        <ProjectReference Include="..\..\src\Raycynix.Extensions.Database.MySql\Raycynix.Extensions.Database.MySql.csproj" />
         <ProjectReference Include="..\..\src\Raycynix.Extensions.Database.Observability\Raycynix.Extensions.Database.Observability.csproj" />
         <ProjectReference Include="..\..\src\Raycynix.Extensions.Database.PostgreSql\Raycynix.Extensions.Database.PostgreSql.csproj" />
         <ProjectReference Include="..\..\src\Raycynix.Extensions.Database.Sqlite\Raycynix.Extensions.Database.Sqlite.csproj" />
@@ -60,6 +58,19 @@
         <ProjectReference Include="..\..\src\Raycynix.Extensions.Messaging.Database\Raycynix.Extensions.Messaging.Database.csproj" />
         <ProjectReference Include="..\..\src\Raycynix.Extensions.Metrics.Abstractions\Raycynix.Extensions.Metrics.Abstractions.csproj" />
         <ProjectReference Include="..\..\src\Raycynix.Extensions.Tracing.Abstractions\Raycynix.Extensions.Tracing.Abstractions.csproj" />
+    </ItemGroup>
+
+    <!-- Raycynix.Extensions.Database.MySql targets net10.0 only. -->
+    <PropertyGroup Condition="'$(TargetFramework)' == 'net10.0'">
+        <DefineConstants>$(DefineConstants);RAYCYNIX_MYSQL</DefineConstants>
+    </PropertyGroup>
+
+    <ItemGroup Condition="'$(TargetFramework)' == 'net10.0'">
+        <ProjectReference Include="..\..\src\Raycynix.Extensions.Database.MySql\Raycynix.Extensions.Database.MySql.csproj" />
+    </ItemGroup>
+
+    <ItemGroup Condition="'$(TargetFramework)' != 'net10.0'">
+        <Compile Remove="Registration\MySqlRegistrationTests.cs" />
     </ItemGroup>
 
 </Project>

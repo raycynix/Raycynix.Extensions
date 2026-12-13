@@ -7,8 +7,8 @@ Aspire AppHost through `IDistributedApplicationBuilder`.
 
 ## Compatibility
 
-- .NET 10
-- Aspire.Hosting 13.5.4
+- .NET 10 or .NET 11
+- Aspire.Hosting 17.0.1
 - `Raycynix.Extensions.Serilog` at the same shared release version
 
 ## Installation

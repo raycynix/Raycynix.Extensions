@@ -4,12 +4,16 @@ using Microsoft.Data.Sqlite;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Options;
+#if RAYCYNIX_MYSQL
 using MySql.Data.MySqlClient;
+#endif
 using Npgsql;
 using Raycynix.Extensions.Database.Abstractions;
 using Raycynix.Extensions.Database.Abstractions.Options;
 using Raycynix.Extensions.Database.MsSql;
+#if RAYCYNIX_MYSQL
 using Raycynix.Extensions.Database.MySql;
+#endif
 using Raycynix.Extensions.Database.PostgreSql;
 using Raycynix.Extensions.Database.Sqlite;
 
@@ -95,6 +99,7 @@ public sealed class ProviderConnectionStringTests
         builder.MultipleActiveResultSets.Should().BeTrue();
     }
 
+#if RAYCYNIX_MYSQL
     /// <summary>
     /// Verifies that MySQL connection-string resolution applies provider-specific settings.
     /// </summary>
@@ -129,6 +134,7 @@ public sealed class ProviderConnectionStringTests
         builder.AllowUserVariables.Should().BeFalse();
         builder.Pooling.Should().BeFalse();
     }
+#endif
 
     /// <summary>
     /// Verifies that SQLite connection-string resolution applies provider-specific settings.
@@ -231,6 +237,7 @@ public sealed class ProviderConnectionStringTests
             .WithMessage("*SQL Server connection requires a host*");
     }
 
+#if RAYCYNIX_MYSQL
     /// <summary>
     /// Verifies that MySQL structured configuration validates provider-required fields.
     /// </summary>
@@ -245,6 +252,7 @@ public sealed class ProviderConnectionStringTests
             .Throw<InvalidOperationException>()
             .WithMessage("*MySQL connection requires a username*");
     }
+#endif
 
     /// <summary>
     /// Verifies that PostgreSQL structured configuration validates provider-required fields.

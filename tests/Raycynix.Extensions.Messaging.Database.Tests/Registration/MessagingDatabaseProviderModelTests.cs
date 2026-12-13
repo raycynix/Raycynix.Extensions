@@ -6,7 +6,9 @@ using Microsoft.Extensions.Logging;
 using Raycynix.Extensions.Database;
 using Raycynix.Extensions.Database.Abstractions;
 using Raycynix.Extensions.Database.MsSql;
+#if RAYCYNIX_MYSQL
 using Raycynix.Extensions.Database.MySql;
+#endif
 using Raycynix.Extensions.Database.PostgreSql;
 using Raycynix.Extensions.Database.Sqlite;
 using Raycynix.Extensions.Messaging.Database.Configurations;
@@ -83,6 +85,7 @@ public sealed class MessagingDatabaseProviderModelTests
         AssertConcurrencyModel(provider);
     }
 
+#if RAYCYNIX_MYSQL
     /// <summary>
     /// Verifies that the MySQL provider builds the messaging model with concurrency tokens required for optimistic leases.
     /// </summary>
@@ -95,6 +98,7 @@ public sealed class MessagingDatabaseProviderModelTests
 
         AssertConcurrencyModel(provider);
     }
+#endif
 
     /// <summary>
     /// Asserts that the messaging inbox and outbox entities are present in the model and use optimistic concurrency.

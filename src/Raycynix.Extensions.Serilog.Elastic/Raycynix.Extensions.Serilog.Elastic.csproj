@@ -4,7 +4,7 @@
         <IsPackable>true</IsPackable>
 
         <Description>Validated Elastic.Serilog.Sinks integration for Raycynix Serilog, with Elasticsearch and Elastic Cloud connectivity, ECS data streams, authentication, buffering, proxy, TLS, ILM, and fail-fast startup validation.</Description>
-        <PackageTags>raycynix;serilog;logging;structured-logging;elasticsearch;elastic;elastic-cloud;ecs;data-stream;ilm;api-key;basic-auth;buffering;proxy;tls;sink;dotnet;net10</PackageTags>
+        <PackageTags>raycynix;serilog;logging;structured-logging;elasticsearch;elastic;elastic-cloud;ecs;data-stream;ilm;api-key;basic-auth;buffering;proxy;tls;sink;dotnet;net10;net11</PackageTags>
 
         <PackageReadmeFile>README.md</PackageReadmeFile>
     </PropertyGroup>
@@ -19,8 +19,8 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Elastic.Serilog.Sinks" Version="9.0.0"/>
-        <PackageReference Include="Serilog" Version="4.4.0" />
+        <PackageReference Include="Elastic.Serilog.Sinks"/>
+        <PackageReference Include="Serilog" />
     </ItemGroup>
 
 </Project>

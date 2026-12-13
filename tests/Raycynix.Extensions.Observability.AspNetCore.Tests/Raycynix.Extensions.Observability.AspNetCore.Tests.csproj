@@ -1,7 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
     <PropertyGroup>
-        <TargetFramework>net10.0</TargetFramework>
         <OutputType>Exe</OutputType>
         <ImplicitUsings>enable</ImplicitUsings>
         <Nullable>enable</Nullable>
@@ -17,24 +16,24 @@
     </PropertyGroup>
 
     <ItemGroup>
-        <PackageReference Include="Azure.Core" Version="1.63.0" />
-        <PackageReference Include="coverlet.MTP" Version="10.1.0">
+        <PackageReference Include="Azure.Core" />
+        <PackageReference Include="coverlet.MTP">
             <PrivateAssets>all</PrivateAssets>
         </PackageReference>
-        <PackageReference Include="FluentAssertions" Version="8.11.0" />
-        <PackageReference Include="Microsoft.ApplicationInsights" Version="3.2.0" />
-        <PackageReference Include="Microsoft.Bcl.AsyncInterfaces" Version="10.0.13" />
-        <PackageReference Include="Microsoft.Identity.Client" Version="4.91.0" />
-        <PackageReference Include="Microsoft.Identity.Client.Extensions.Msal" Version="4.91.0" />
-        <PackageReference Include="Microsoft.IdentityModel.Abstractions" Version="8.23.0" />
-        <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
-        <PackageReference Include="OpenTelemetry" Version="1.19.1" />
-        <PackageReference Include="OpenTelemetry.Api" Version="1.19.1" />
-        <PackageReference Include="OpenTelemetry.Exporter.Prometheus.AspNetCore" Version="1.19.1-beta.1" />
-        <PackageReference Include="OpenTelemetry.Extensions.Hosting" Version="1.19.1" />
-        <PackageReference Include="System.Memory.Data" Version="10.0.13" />
-        <PackageReference Include="System.Security.Cryptography.ProtectedData" Version="10.0.13" />
-        <PackageReference Include="xunit.v3.mtp-v2" Version="4.0.2" />
+        <PackageReference Include="FluentAssertions" />
+        <PackageReference Include="Microsoft.ApplicationInsights" />
+        <PackageReference Include="Microsoft.Bcl.AsyncInterfaces" />
+        <PackageReference Include="Microsoft.Identity.Client" />
+        <PackageReference Include="Microsoft.Identity.Client.Extensions.Msal" />
+        <PackageReference Include="Microsoft.IdentityModel.Abstractions" />
+        <PackageReference Include="Newtonsoft.Json" />
+        <PackageReference Include="OpenTelemetry" />
+        <PackageReference Include="OpenTelemetry.Api" />
+        <PackageReference Include="OpenTelemetry.Exporter.Prometheus.AspNetCore" />
+        <PackageReference Include="OpenTelemetry.Extensions.Hosting" />
+        <PackageReference Include="System.Memory.Data" />
+        <PackageReference Include="System.Security.Cryptography.ProtectedData" />
+        <PackageReference Include="xunit.v3.mtp-v2" />
     </ItemGroup>
 
     <ItemGroup>
@@ -51,7 +50,7 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Microsoft.AspNetCore.TestHost" Version="10.0.13" />
+        <PackageReference Include="Microsoft.AspNetCore.TestHost" />
     </ItemGroup>
 
 </Project>

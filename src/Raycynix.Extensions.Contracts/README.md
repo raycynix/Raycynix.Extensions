@@ -6,7 +6,7 @@ This package follows the shared version in [Directory.Build.props](../../Directo
 
 ## Package
 
-- Target framework: `net10.0`
+- Target frameworks: `net10.0`, `net11.0`
 - Transport-neutral and independent of ASP.NET Core
 
 ## What it contains

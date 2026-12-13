@@ -4,7 +4,7 @@
         <IsPackable>true</IsPackable>
 
         <Description>ASP.NET Core JWT authentication, configurable rate limiting, validated dynamic authorization policies, action attributes, and request security context wiring.</Description>
-        <PackageTags>raycynix;security;aspnetcore;jwt;authorization;authentication;rate-limiting;throttling;policies;claims;options;validation;web;dotnet;net10</PackageTags>
+        <PackageTags>raycynix;security;aspnetcore;jwt;authorization;authentication;rate-limiting;throttling;policies;claims;options;validation;web;dotnet;net10;net11</PackageTags>
 
         <PackageReadmeFile>README.md</PackageReadmeFile>
     </PropertyGroup>
@@ -20,12 +20,12 @@
 
     <ItemGroup>
         <FrameworkReference Include="Microsoft.AspNetCore.App"/>
-        <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="10.0.13" />
-        <PackageReference Include="Microsoft.Bcl.Cryptography" Version="10.0.13" />
-        <PackageReference Include="Microsoft.IdentityModel.Abstractions" Version="8.23.0" />
-        <PackageReference Include="Microsoft.IdentityModel.JsonWebTokens" Version="8.23.0" />
-        <PackageReference Include="Microsoft.IdentityModel.Protocols" Version="8.23.0" />
-        <PackageReference Include="Microsoft.IdentityModel.Protocols.OpenIdConnect" Version="8.23.0" />
+        <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" />
+        <PackageReference Include="Microsoft.Bcl.Cryptography" />
+        <PackageReference Include="Microsoft.IdentityModel.Abstractions" />
+        <PackageReference Include="Microsoft.IdentityModel.JsonWebTokens" />
+        <PackageReference Include="Microsoft.IdentityModel.Protocols" />
+        <PackageReference Include="Microsoft.IdentityModel.Protocols.OpenIdConnect" />
     </ItemGroup>
 
 </Project>

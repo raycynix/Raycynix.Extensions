@@ -9,7 +9,7 @@ to Elasticsearch data streams.
 
 ## Compatibility
 
-- .NET 10
+- .NET 10 or .NET 11
 - `Raycynix.Extensions.Serilog` at the same shared release version
 - `Elastic.Serilog.Sinks` 9.0.0
 - Elastic Stack 8.15.0 or later, as required by the official sink 9.0.0

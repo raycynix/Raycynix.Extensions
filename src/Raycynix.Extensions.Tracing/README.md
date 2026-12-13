@@ -2,7 +2,7 @@
 
 This package follows the shared version in [Directory.Build.props](../../Directory.Build.props). See [CHANGELOG.md](CHANGELOG.md) for release history.
 
-This package provides provider-neutral tracing registration for .NET 10 applications.
+This package provides provider-neutral tracing registration for .NET 10 and .NET 11 applications.
 
 ## What it contains
 

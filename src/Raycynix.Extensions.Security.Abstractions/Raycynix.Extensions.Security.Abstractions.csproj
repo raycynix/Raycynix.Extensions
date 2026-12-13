@@ -4,7 +4,7 @@
         <IsPackable>true</IsPackable>
 
         <Description>Validated abstractions for Raycynix security contexts, authorization attributes, shared claims, RBAC permissions, and secret resolution contracts.</Description>
-        <PackageTags>raycynix;security;authorization;abstractions;claims;rbac;permissions;secrets;contracts;validation;dotnet;net10</PackageTags>
+        <PackageTags>raycynix;security;authorization;abstractions;claims;rbac;permissions;secrets;contracts;validation;dotnet;net10;net11</PackageTags>
 
         <PackageReadmeFile>README.md</PackageReadmeFile>
     </PropertyGroup>

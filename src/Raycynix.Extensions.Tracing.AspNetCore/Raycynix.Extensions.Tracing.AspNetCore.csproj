@@ -4,7 +4,7 @@
         <IsPackable>true</IsPackable>
 
         <Description>Stable OpenTelemetry ASP.NET Core tracing instrumentation for the shared Raycynix ActivitySource, OTLP exporters, Aspire, and logging correlation.</Description>
-        <PackageTags>raycynix;tracing;aspnetcore;opentelemetry;otlp;aspire;http;correlation;activitysource;instrumentation;dotnet;net10</PackageTags>
+        <PackageTags>raycynix;tracing;aspnetcore;opentelemetry;otlp;aspire;http;correlation;activitysource;instrumentation;dotnet;net10;net11</PackageTags>
 
         <PackageReadmeFile>README.md</PackageReadmeFile>
     </PropertyGroup>
@@ -20,10 +20,10 @@
 
     <ItemGroup>
         <FrameworkReference Include="Microsoft.AspNetCore.App"/>
-        <PackageReference Include="OpenTelemetry" Version="1.19.1" />
-        <PackageReference Include="OpenTelemetry.Api" Version="1.19.1" />
-        <PackageReference Include="OpenTelemetry.Extensions.Hosting" Version="1.19.1" />
-        <PackageReference Include="OpenTelemetry.Instrumentation.AspNetCore" Version="1.19.0" />
+        <PackageReference Include="OpenTelemetry" />
+        <PackageReference Include="OpenTelemetry.Api" />
+        <PackageReference Include="OpenTelemetry.Extensions.Hosting" />
+        <PackageReference Include="OpenTelemetry.Instrumentation.AspNetCore" />
     </ItemGroup>
 
 </Project>

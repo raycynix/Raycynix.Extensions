@@ -30,7 +30,7 @@ internal sealed class SmtpEmailSender(
         message.Validate();
 
         logger?.LogDebug(
-            "Preparing SMTP email send. ToCount={ToCount}, CcCount={CcCount}, BccCount={BccCount}, AttachmentCount={AttachmentCount}, HeaderCount={HeaderCount}.",
+            "Preparing SMTP email send. ToCount={ToCount}, CcCount={CcCount}, BccCount={BccCount}, AttachmentCount={AttachmentCount}, HeaderCount={HeaderCount}",
             message.To.Count,
             message.Cc.Count,
             message.Bcc.Count,
@@ -38,7 +38,7 @@ internal sealed class SmtpEmailSender(
             message.Headers.Count);
 
         using var mimeMessage = await mimeMessageFactory.CreateAsync(message, cancellationToken);
-        using var client = new SmtpClient();
+        await using var client = new SmtpClient();
         client.Timeout = smtpOptions.TimeoutMilliseconds;
 
         try
@@ -46,7 +46,7 @@ internal sealed class SmtpEmailSender(
             var secureSocketOptions = SmtpSecureSocketOptionsMapper.Map(smtpOptions);
 
             logger?.LogDebug(
-                "Connecting to SMTP server. Host={Host}, Port={Port}, SecureSocketOptions={SecureSocketOptions}, TimeoutMilliseconds={TimeoutMilliseconds}.",
+                "Connecting to SMTP server. Host={Host}, Port={Port}, SecureSocketOptions={SecureSocketOptions}, TimeoutMilliseconds={TimeoutMilliseconds}",
                 smtpOptions.Host,
                 smtpOptions.Port,
                 secureSocketOptions,
@@ -62,29 +62,37 @@ internal sealed class SmtpEmailSender(
             if (credentials is not null)
             {
                 logger?.LogDebug(
-                    "Authenticating SMTP client. UsesDefaultCredentials={UsesDefaultCredentials}.",
+                    "Authenticating SMTP client. UsesDefaultCredentials={UsesDefaultCredentials}",
                     smtpOptions.UseDefaultCredentials);
 
                 await client.AuthenticateAsync(credentials, cancellationToken);
             }
             else
             {
-                logger?.LogDebug("SMTP client authentication skipped because no credentials are configured.");
+                logger?.LogDebug("SMTP client authentication skipped because no credentials are configured");
             }
 
-            logger?.LogDebug("Sending SMTP email message.");
-            await client.SendAsync(mimeMessage, cancellationToken);
-            logger?.LogDebug("Disconnecting SMTP client after successful send.");
+            logger?.LogDebug("Sending SMTP email message");
+            // MailKit 5 sends request objects; SmtpClient always returns SmtpSendResult.
+            var sendResult = (SmtpSendResult)await client.SendAsync(new SmtpSendRequest(mimeMessage), cancellationToken);
+
+            logger?.LogDebug(
+                "SMTP server accepted the email message. StatusCode={StatusCode}, AcceptedRecipientCount={AcceptedRecipientCount}, RejectedRecipientCount={RejectedRecipientCount}",
+                sendResult.StatusCode,
+                sendResult.AcceptedRecipients.Count,
+                sendResult.RejectedRecipients.Count);
+
+            logger?.LogDebug("Disconnecting SMTP client after successful send");
             await client.DisconnectAsync(quit: true, cancellationToken);
 
-            logger?.LogInformation("SMTP email message sent successfully.");
+            logger?.LogInformation("SMTP email message sent successfully");
             return EmailSendResult.Success(ProviderName);
         }
         catch (SmtpCommandException exception)
         {
             logger?.LogWarning(
                 exception,
-                "SMTP server rejected the email send operation. StatusCode={StatusCode}.",
+                "SMTP server rejected the email send operation. StatusCode={StatusCode}",
                 exception.StatusCode);
 
             return EmailSendResult.Failure(
@@ -94,7 +102,7 @@ internal sealed class SmtpEmailSender(
         }
         catch (Exception exception) when (exception is SmtpProtocolException or IOException or SocketException or AuthenticationException)
         {
-            logger?.LogError(exception, "SMTP provider could not complete the email send operation.");
+            logger?.LogError(exception, "SMTP provider could not complete the email send operation");
 
             throw new EmailSendException("SMTP provider could not complete the email send operation.", exception);
         }

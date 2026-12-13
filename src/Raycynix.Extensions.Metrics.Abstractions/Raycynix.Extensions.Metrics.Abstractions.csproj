@@ -4,7 +4,7 @@
         <IsPackable>true</IsPackable>
 
         <Description>Shared meter identity and System.Diagnostics.Metrics helpers for consistent Raycynix instrumentation without provider-specific contracts.</Description>
-        <PackageTags>raycynix;metrics;abstractions;system-diagnostics-metrics;meter;histogram;instrumentation;opentelemetry;dotnet;net10</PackageTags>
+        <PackageTags>raycynix;metrics;abstractions;system-diagnostics-metrics;meter;histogram;instrumentation;opentelemetry;dotnet;net10;net11</PackageTags>
 
         <PackageReadmeFile>README.md</PackageReadmeFile>
     </PropertyGroup>
