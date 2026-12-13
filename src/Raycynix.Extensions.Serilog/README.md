@@ -51,7 +51,7 @@ dotnet add package Raycynix.Extensions.Serilog
 
 ## Compatibility
 
-The 3.x package line targets .NET 10 and the Microsoft.Extensions 10 hosting stack. It
+The 3.x package line targets .NET 10 and .NET 11 with the matching Microsoft.Extensions hosting stack. It
 uses Serilog 4.3, Serilog.Extensions.Hosting 10, and
 Serilog.Settings.Configuration 10. Applications write through the standard
 Microsoft `ILogger<T>` API; direct use of the static Serilog logger is optional.

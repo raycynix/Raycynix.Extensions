@@ -149,7 +149,7 @@ await host.RunAsync();
 
 ## Logging overview
 
-The 3.0 logging packages target .NET 10 and use the standard
+The logging packages target .NET 10 and .NET 11 and use the standard
 `Microsoft.Extensions.Logging.ILogger<T>` API. `Raycynix.Extensions.Serilog`
 provides Serilog host registration, native configuration, service metadata,
 ordered extension points, and fallback console output. Optional packages extend

@@ -1,5 +1,12 @@
 # Changelog
 
+## 3.2.0
+
+### Changed
+
+- Targets `net10.0` and `net11.0`.
+- Updated to MailKit 5.1: messages are sent through `SmtpSendRequest`, the SMTP status code and accepted/rejected recipient counts are logged at debug level, and the client is disposed asynchronously. Public API and error handling are unchanged.
+
 ## 3.1.1
 
 ### Changed
