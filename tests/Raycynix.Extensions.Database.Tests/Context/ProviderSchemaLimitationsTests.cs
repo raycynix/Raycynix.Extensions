@@ -8,13 +8,17 @@ public sealed class ProviderSchemaLimitationsTests
 {
     [Theory]
     [InlineData(false)]
+#if RAYCYNIX_MYSQL
     [InlineData(true)]
+#endif
     public void Provider_ShouldUseNativeSchemaSemantics(bool mysql)
     {
         var options = new DbContextOptionsBuilder();
+#if RAYCYNIX_MYSQL
         if (mysql)
             options.UseMySQL("Server=localhost;Database=schema_tests;User ID=test;Password=test");
         else
+#endif
             options.UseSqlite("Data Source=:memory:");
         using var context = new SchemaContext(options.Options);
 

@@ -1,6 +1,8 @@
 using FluentAssertions;
 using Raycynix.Extensions.Database.MsSql.Options;
+#if RAYCYNIX_MYSQL
 using Raycynix.Extensions.Database.MySql.Options;
+#endif
 using Raycynix.Extensions.Database.PostgreSql.Options;
 using Raycynix.Extensions.Database.Sqlite.Options;
 
@@ -39,6 +41,7 @@ public sealed class ProviderOptionsDefaultsTests
         configuration.CommandTimeoutSeconds.Should().BeNull();
     }
 
+#if RAYCYNIX_MYSQL
     /// <summary>
     /// Verifies defaults for MySQL settings.
     /// </summary>
@@ -51,6 +54,7 @@ public sealed class ProviderOptionsDefaultsTests
         configuration.Pooling.Should().BeTrue();
         configuration.CommandTimeoutSeconds.Should().BeNull();
     }
+#endif
 
     /// <summary>
     /// Verifies defaults for SQLite settings.
@@ -99,6 +103,7 @@ public sealed class ProviderOptionsDefaultsTests
         action.Should().Throw<ArgumentOutOfRangeException>();
     }
 
+#if RAYCYNIX_MYSQL
     /// <summary>
     /// Verifies MySQL timeout validation.
     /// </summary>
@@ -114,6 +119,7 @@ public sealed class ProviderOptionsDefaultsTests
 
         action.Should().Throw<ArgumentOutOfRangeException>();
     }
+#endif
 
     /// <summary>
     /// Verifies SQLite mode validation.
