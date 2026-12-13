@@ -4,7 +4,7 @@
         <IsPackable>true</IsPackable>
 
         <Description>ASP.NET Core Identity EF Core integration with typed DatabaseOptions, default and custom contexts, model discovery, provider validation, and initialization.</Description>
-        <PackageTags>raycynix;database;aspnetcore;identity;aspnetcore-identity;efcore;entityframework;options;identitydbcontext;custom-context;generic-identity;configurators;model-cache;migrations;initialization;provider-validation;dotnet;net10</PackageTags>
+        <PackageTags>raycynix;database;aspnetcore;identity;aspnetcore-identity;efcore;entityframework;options;identitydbcontext;custom-context;generic-identity;configurators;model-cache;migrations;initialization;provider-validation;dotnet;net10;net11</PackageTags>
 
         <PackageReadmeFile>README.md</PackageReadmeFile>
     </PropertyGroup>
@@ -20,8 +20,8 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" Version="10.0.13" />
-        <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="10.0.13" />
+        <PackageReference Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" Version="$(DotNetPackageVersion)" />
+        <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="$(DotNetPackageVersion)" />
     </ItemGroup>
 
 </Project>

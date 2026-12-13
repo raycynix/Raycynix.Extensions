@@ -4,7 +4,7 @@
         <IsPackable>true</IsPackable>
 
         <Description>ASP.NET Core middleware for secure structured Raycynix JSON error responses, validation errors, correlation metadata, and transient retry hints.</Description>
-        <PackageTags>raycynix;exceptions;aspnetcore;middleware;web;http;error-handling;json;validation;security;dotnet;net10</PackageTags>
+        <PackageTags>raycynix;exceptions;aspnetcore;middleware;web;http;error-handling;json;validation;security;dotnet;net10;net11</PackageTags>
 
         <PackageReadmeFile>README.md</PackageReadmeFile>
     </PropertyGroup>

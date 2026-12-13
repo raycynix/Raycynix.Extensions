@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk.Web">
 
     <PropertyGroup>
-        <TargetFramework>net10.0</TargetFramework>
+        <TargetFrameworks>net11.0</TargetFrameworks>
         <ImplicitUsings>enable</ImplicitUsings>
         <Nullable>enable</Nullable>
         <IsPackable>false</IsPackable>
@@ -14,8 +14,8 @@
     </PropertyGroup>
 
     <ItemGroup>
-        <PackageReference Include="OpenTelemetry" Version="1.19.1" />
-        <PackageReference Include="OpenTelemetry.Api" Version="1.19.1" />
+        <PackageReference Include="OpenTelemetry" Version="1.21.0" />
+        <PackageReference Include="OpenTelemetry.Api" Version="1.21.0" />
         <PackageReference Include="OpenTelemetry.Exporter.Prometheus.AspNetCore" Version="1.19.1-beta.1" />
         <ProjectReference Include="..\..\src\Raycynix.Extensions.Observability.AspNetCore\Raycynix.Extensions.Observability.AspNetCore.csproj"/>
     </ItemGroup>

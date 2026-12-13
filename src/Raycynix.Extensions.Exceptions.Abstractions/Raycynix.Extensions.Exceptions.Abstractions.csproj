@@ -4,7 +4,7 @@
         <IsPackable>true</IsPackable>
 
         <Description>Validated abstractions and contracts for Raycynix exception handling, public error responses, retry execution, masking, and background failure flows.</Description>
-        <PackageTags>raycynix;exceptions;abstractions;contracts;error-handling;error-response;retry;masking;background;validation;dotnet;net10</PackageTags>
+        <PackageTags>raycynix;exceptions;abstractions;contracts;error-handling;error-response;retry;masking;background;validation;dotnet;net10;net11</PackageTags>
 
         <PackageReadmeFile>README.md</PackageReadmeFile>
     </PropertyGroup>

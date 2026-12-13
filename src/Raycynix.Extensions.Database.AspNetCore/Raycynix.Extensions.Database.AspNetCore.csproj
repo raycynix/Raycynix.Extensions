@@ -4,7 +4,7 @@
         <IsPackable>true</IsPackable>
 
         <Description>ASP.NET Core startup integration for validated Raycynix database creation and migration initialization from WebApplication.</Description>
-        <PackageTags>raycynix;database;aspnetcore;webapplication;web;startup;initialization;migrations;options;minimal-api;dotnet;net10</PackageTags>
+        <PackageTags>raycynix;database;aspnetcore;webapplication;web;startup;initialization;migrations;options;minimal-api;dotnet;net10;net11</PackageTags>
 
         <PackageReadmeFile>README.md</PackageReadmeFile>
     </PropertyGroup>

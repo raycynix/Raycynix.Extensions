@@ -4,7 +4,7 @@
         <IsPackable>true</IsPackable>
 
         <Description>ASP.NET Core integrations for Raycynix appsettings and dotenv source setup, application environment registration, feature flag options, configurable feature gate middleware, endpoint metadata, and Minimal API feature gates.</Description>
-        <PackageTags>raycynix;configuration;aspnetcore;dotenv;env-file;feature-flags;feature-gates;minimal-api;middleware;endpoints;options;typed-options;dotnet;net10</PackageTags>
+        <PackageTags>raycynix;configuration;aspnetcore;dotenv;env-file;feature-flags;feature-gates;minimal-api;middleware;endpoints;options;typed-options;dotnet;net10;net11</PackageTags>
 
         <PackageReadmeFile>README.md</PackageReadmeFile>
     </PropertyGroup>

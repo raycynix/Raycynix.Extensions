@@ -4,7 +4,7 @@
         <IsPackable>true</IsPackable>
 
         <Description>Transport-safe shared API contracts for .NET, including semantic contract versions, evolution metadata, paging, money and quantity models, validation errors, and versioned envelopes.</Description>
-        <PackageTags>raycynix;contracts;dto;semantic-versioning;contract-versioning;contract-metadata;api;errors;paging;validation;serialization;dotnet;net10</PackageTags>
+        <PackageTags>raycynix;contracts;dto;semantic-versioning;contract-versioning;contract-metadata;api;errors;paging;validation;serialization;dotnet;net10;net11</PackageTags>
 
         <PackageReadmeFile>README.md</PackageReadmeFile>
     </PropertyGroup>

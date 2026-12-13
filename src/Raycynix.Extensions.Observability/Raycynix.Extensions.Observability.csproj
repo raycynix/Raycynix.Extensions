@@ -4,7 +4,7 @@
         <IsPackable>true</IsPackable>
 
         <Description>Provider-neutral observability composition for Raycynix applications, combining standard .NET metrics, tracing, and ambient operation context registration.</Description>
-        <PackageTags>raycynix;observability;metrics;system-diagnostics-metrics;imeterfactory;tracing;correlation;operation-context;opentelemetry;dotnet;net10</PackageTags>
+        <PackageTags>raycynix;observability;metrics;system-diagnostics-metrics;imeterfactory;tracing;correlation;operation-context;opentelemetry;dotnet;net10;net11</PackageTags>
 
         <PackageReadmeFile>README.md</PackageReadmeFile>
     </PropertyGroup>

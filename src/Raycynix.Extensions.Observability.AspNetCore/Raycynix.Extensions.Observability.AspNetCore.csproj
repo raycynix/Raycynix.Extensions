@@ -4,7 +4,7 @@
         <IsPackable>true</IsPackable>
 
         <Description>ASP.NET Core observability composition with correlation propagation, standard OpenTelemetry request metrics, tracing, and explicit health endpoint mapping.</Description>
-        <PackageTags>raycynix;observability;aspnetcore;opentelemetry;metrics;tracing;middleware;healthchecks;http;correlation;propagation;dotnet;net10</PackageTags>
+        <PackageTags>raycynix;observability;aspnetcore;opentelemetry;metrics;tracing;middleware;healthchecks;http;correlation;propagation;dotnet;net10;net11</PackageTags>
 
         <PackageReadmeFile>README.md</PackageReadmeFile>
     </PropertyGroup>

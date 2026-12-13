@@ -5,7 +5,7 @@
 
 
         <Description>Serilog hosting integration for .NET 10 applications using Microsoft.Extensions.Logging, with native configuration, service metadata enrichment, fallback console output, dependency-injected components, and ordered extension points.</Description>
-        <PackageTags>raycynix;serilog;logging;microsoft-extensions-logging;structured-logging;generic-host;aspnetcore;dependency-injection;configuration;console;enrichment;message-templates;dotnet;net10</PackageTags>
+        <PackageTags>raycynix;serilog;logging;microsoft-extensions-logging;structured-logging;generic-host;aspnetcore;dependency-injection;configuration;console;enrichment;message-templates;dotnet;net10;net11</PackageTags>
 
         <PackageReadmeFile>README.md</PackageReadmeFile>
     </PropertyGroup>
@@ -16,15 +16,15 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Microsoft.Extensions.Configuration.Abstractions" Version="10.0.13" />
-        <PackageReference Include="Microsoft.Extensions.Configuration.Binder" Version="10.0.13"/>
-        <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="10.0.13"/>
-        <PackageReference Include="Microsoft.Extensions.Hosting.Abstractions" Version="10.0.13"/>
-        <PackageReference Include="Microsoft.Extensions.Logging" Version="10.0.13"/>
-        <PackageReference Include="Serilog" Version="4.4.0"/>
+        <PackageReference Include="Microsoft.Extensions.Configuration.Abstractions" Version="$(DotNetPackageVersion)" />
+        <PackageReference Include="Microsoft.Extensions.Configuration.Binder" Version="$(DotNetPackageVersion)"/>
+        <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="$(DotNetPackageVersion)"/>
+        <PackageReference Include="Microsoft.Extensions.Hosting.Abstractions" Version="$(DotNetPackageVersion)"/>
+        <PackageReference Include="Microsoft.Extensions.Logging" Version="$(DotNetPackageVersion)"/>
+        <PackageReference Include="Serilog" Version="4.4.2" />
         <PackageReference Include="Serilog.Extensions.Hosting" Version="10.0.0"/>
         <PackageReference Include="Serilog.Settings.Configuration" Version="10.0.1"/>
-        <PackageReference Include="Serilog.Sinks.Console" Version="6.1.1"/>
+        <PackageReference Include="Serilog.Sinks.Console" Version="6.1.2" />
     </ItemGroup>
 
 </Project>

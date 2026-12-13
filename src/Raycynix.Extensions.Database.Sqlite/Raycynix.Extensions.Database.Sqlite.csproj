@@ -4,7 +4,7 @@
         <IsPackable>true</IsPackable>
 
         <Description>SQLite EF Core integration with typed SqliteOptions, validated mode and cache settings, connection-string composition, and migrations.</Description>
-        <PackageTags>raycynix;database;sqlite;provider;options;configuration;provider-validation;efcore;entityframework;migrations;connection-string;embedded-database;dotnet;net10</PackageTags>
+        <PackageTags>raycynix;database;sqlite;provider;options;configuration;provider-validation;efcore;entityframework;migrations;connection-string;embedded-database;dotnet;net10;net11</PackageTags>
 
         <PackageReadmeFile>README.md</PackageReadmeFile>
     </PropertyGroup>
@@ -17,8 +17,8 @@
     <ItemGroup>
         <PackageReference Include="SQLitePCLRaw.bundle_e_sqlite3" Version="3.0.5"/>
         <PackageReference Include="SQLitePCLRaw.core" Version="3.0.5"/>
-        <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="10.0.13" />
-        <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="10.0.13" />
+        <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="$(DotNetPackageVersion)" />
+        <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="$(DotNetPackageVersion)" />
     </ItemGroup>
 
     <ItemGroup>
