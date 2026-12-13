@@ -11,16 +11,6 @@
         <AnalysisLevel>latest</AnalysisLevel>
     </PropertyGroup>
 
-    <PropertyGroup Condition="'$(TargetFramework)' == 'net11.0'">
-        <DotNetPackageVersion>11.0.1</DotNetPackageVersion>
-        <NpgsqlEntityFrameworkCorePackageVersion>11.0.0</NpgsqlEntityFrameworkCorePackageVersion>
-    </PropertyGroup>
-
-    <PropertyGroup Condition="'$(TargetFramework)' != 'net11.0'">
-        <DotNetPackageVersion>10.0.16</DotNetPackageVersion>
-        <NpgsqlEntityFrameworkCorePackageVersion>10.0.4</NpgsqlEntityFrameworkCorePackageVersion>
-    </PropertyGroup>
-
     <PropertyGroup>
         <PackageIcon>logo.png</PackageIcon>
         <PackageLicenseFile>LICENSE</PackageLicenseFile>

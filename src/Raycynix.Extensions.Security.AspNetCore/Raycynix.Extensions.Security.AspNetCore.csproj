@@ -20,12 +20,12 @@
 
     <ItemGroup>
         <FrameworkReference Include="Microsoft.AspNetCore.App"/>
-        <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="$(DotNetPackageVersion)" />
-        <PackageReference Include="Microsoft.Bcl.Cryptography" Version="$(DotNetPackageVersion)" />
-        <PackageReference Include="Microsoft.IdentityModel.Abstractions" Version="8.25.0" />
-        <PackageReference Include="Microsoft.IdentityModel.JsonWebTokens" Version="8.25.0" />
-        <PackageReference Include="Microsoft.IdentityModel.Protocols" Version="8.25.0" />
-        <PackageReference Include="Microsoft.IdentityModel.Protocols.OpenIdConnect" Version="8.25.0" />
+        <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" />
+        <PackageReference Include="Microsoft.Bcl.Cryptography" />
+        <PackageReference Include="Microsoft.IdentityModel.Abstractions" />
+        <PackageReference Include="Microsoft.IdentityModel.JsonWebTokens" />
+        <PackageReference Include="Microsoft.IdentityModel.Protocols" />
+        <PackageReference Include="Microsoft.IdentityModel.Protocols.OpenIdConnect" />
     </ItemGroup>
 
 </Project>

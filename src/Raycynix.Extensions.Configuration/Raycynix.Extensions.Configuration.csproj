@@ -19,18 +19,18 @@
     </ItemGroup>
     
     <ItemGroup>
-        <PackageReference Include="Microsoft.Extensions.Configuration" Version="$(DotNetPackageVersion)" />
-        <PackageReference Include="Microsoft.Extensions.Configuration.Binder" Version="$(DotNetPackageVersion)" />
-        <PackageReference Include="Microsoft.Extensions.Configuration.CommandLine" Version="$(DotNetPackageVersion)" />
-        <PackageReference Include="Microsoft.Extensions.Configuration.EnvironmentVariables" Version="$(DotNetPackageVersion)" />
-        <PackageReference Include="Microsoft.Extensions.Configuration.FileExtensions" Version="$(DotNetPackageVersion)" />
-        <PackageReference Include="Microsoft.Extensions.Configuration.Json" Version="$(DotNetPackageVersion)" />
-        <PackageReference Include="Microsoft.Extensions.Options" Version="$(DotNetPackageVersion)" />
-        <PackageReference Include="Microsoft.Extensions.Options.ConfigurationExtensions" Version="$(DotNetPackageVersion)" />
-        <PackageReference Include="Microsoft.Extensions.Configuration.UserSecrets" Version="$(DotNetPackageVersion)" />
-        <PackageReference Include="Microsoft.Extensions.FileProviders.Physical" Version="$(DotNetPackageVersion)" />
-        <PackageReference Include="Microsoft.Extensions.Hosting.Abstractions" Version="$(DotNetPackageVersion)" />
-        <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="$(DotNetPackageVersion)" />
+        <PackageReference Include="Microsoft.Extensions.Configuration" />
+        <PackageReference Include="Microsoft.Extensions.Configuration.Binder" />
+        <PackageReference Include="Microsoft.Extensions.Configuration.CommandLine" />
+        <PackageReference Include="Microsoft.Extensions.Configuration.EnvironmentVariables" />
+        <PackageReference Include="Microsoft.Extensions.Configuration.FileExtensions" />
+        <PackageReference Include="Microsoft.Extensions.Configuration.Json" />
+        <PackageReference Include="Microsoft.Extensions.Options" />
+        <PackageReference Include="Microsoft.Extensions.Options.ConfigurationExtensions" />
+        <PackageReference Include="Microsoft.Extensions.Configuration.UserSecrets" />
+        <PackageReference Include="Microsoft.Extensions.FileProviders.Physical" />
+        <PackageReference Include="Microsoft.Extensions.Hosting.Abstractions" />
+        <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" />
     </ItemGroup>
 
 </Project>

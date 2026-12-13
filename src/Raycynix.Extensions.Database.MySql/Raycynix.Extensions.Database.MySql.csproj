@@ -17,13 +17,13 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="System.Configuration.ConfigurationManager" Version="$(DotNetPackageVersion)" />
-        <PackageReference Include="System.Security.Cryptography.ProtectedData" Version="$(DotNetPackageVersion)" />
-        <PackageReference Include="System.Security.Permissions" Version="$(DotNetPackageVersion)" />
-        <PackageReference Include="ZstdSharp.Port" Version="0.9.1" />
-        <PackageReference Include="Google.Protobuf" Version="3.37.0" />
-        <PackageReference Include="MySql.EntityFrameworkCore" Version="10.0.12" />
-        <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="$(DotNetPackageVersion)" />
+        <PackageReference Include="System.Configuration.ConfigurationManager" />
+        <PackageReference Include="System.Security.Cryptography.ProtectedData" />
+        <PackageReference Include="System.Security.Permissions" />
+        <PackageReference Include="ZstdSharp.Port" />
+        <PackageReference Include="Google.Protobuf" />
+        <PackageReference Include="MySql.EntityFrameworkCore" />
+        <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" />
     </ItemGroup>
 
     <ItemGroup>

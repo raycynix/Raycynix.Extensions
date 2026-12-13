@@ -20,21 +20,21 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Aspire.Hosting" Version="17.0.1" />
-        <PackageReference Include="Google.Protobuf" Version="3.37.0" />
-        <PackageReference Include="Grpc.Net.Client" Version="2.85.0" />
-        <PackageReference Include="Microsoft.Extensions.Configuration.Binder" Version="$(DotNetPackageVersion)" />
-        <PackageReference Include="Microsoft.Extensions.Configuration.EnvironmentVariables" Version="$(DotNetPackageVersion)" />
-        <PackageReference Include="Microsoft.Extensions.Configuration.FileExtensions" Version="$(DotNetPackageVersion)" />
-        <PackageReference Include="Microsoft.Extensions.Configuration.Json" Version="$(DotNetPackageVersion)" />
-        <PackageReference Include="Microsoft.Extensions.Hosting" Version="$(DotNetPackageVersion)" />
-        <PackageReference Include="Microsoft.Extensions.Hosting.Abstractions" Version="$(DotNetPackageVersion)" />
-        <PackageReference Include="Microsoft.Extensions.Http" Version="$(DotNetPackageVersion)" />
-        <PackageReference Include="Microsoft.Extensions.Logging.Configuration" Version="$(DotNetPackageVersion)" />
-        <PackageReference Include="System.Text.Json" Version="$(DotNetPackageVersion)" NoWarn="NU1510" />
-        <PackageReference Include="OpenTelemetry" Version="1.21.0" />
-        <PackageReference Include="OpenTelemetry.Api" Version="1.21.0" />
-        <PackageReference Include="OpenTelemetry.Extensions.Hosting" Version="1.21.0" />
+        <PackageReference Include="Aspire.Hosting" />
+        <PackageReference Include="Google.Protobuf" />
+        <PackageReference Include="Grpc.Net.Client" />
+        <PackageReference Include="Microsoft.Extensions.Configuration.Binder" />
+        <PackageReference Include="Microsoft.Extensions.Configuration.EnvironmentVariables" />
+        <PackageReference Include="Microsoft.Extensions.Configuration.FileExtensions" />
+        <PackageReference Include="Microsoft.Extensions.Configuration.Json" />
+        <PackageReference Include="Microsoft.Extensions.Hosting" />
+        <PackageReference Include="Microsoft.Extensions.Hosting.Abstractions" />
+        <PackageReference Include="Microsoft.Extensions.Http" />
+        <PackageReference Include="Microsoft.Extensions.Logging.Configuration" />
+        <PackageReference Include="System.Text.Json" NoWarn="NU1510" />
+        <PackageReference Include="OpenTelemetry" />
+        <PackageReference Include="OpenTelemetry.Api" />
+        <PackageReference Include="OpenTelemetry.Extensions.Hosting" />
     </ItemGroup>
 
 </Project>

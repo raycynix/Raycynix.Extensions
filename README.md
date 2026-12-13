@@ -15,6 +15,14 @@ For a release, update `Version` in `Directory.Build.props`, the [release overvie
 and each package's changelog. NuGet release notes inherit `$(Version)` and link to those changelogs.
 Test and example projects are not published packages and may retain their own version metadata.
 
+Package dependencies use [Central Package Management](https://learn.microsoft.com/nuget/consume-packages/central-package-management):
+every version is declared in [Directory.Packages.props](Directory.Packages.props), and `PackageReference`
+items in projects have no `Version`. Packages released with the .NET runtime (Microsoft.Extensions,
+EF Core, ASP.NET Core, `System.*`) and Npgsql EF Core resolve per target framework through the
+`DotNetPackageVersion` and `NpgsqlEntityFrameworkCorePackageVersion` properties in that file; update
+those properties rather than the individual items, so `net10.0` keeps the .NET 10 line and `net11.0`
+the .NET 11 line.
+
 Version 3.0.1 adds optional database schema attributes and fluent mapping, PostgreSQL and SQL Server
 default-schema options, and schema-aware EF Core model caching. Schema configuration remains
 optional. See the [PostgreSQL schema guide](src/Raycynix.Extensions.Database.PostgreSql/README.md#table-schemas).

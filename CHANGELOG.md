@@ -11,7 +11,8 @@ All published packages share version **3.2.0**, defined in [Directory.Build.prop
 ### Changed
 
 - `Raycynix.Extensions.Database.MySql` stays on `net10.0` until `MySql.EntityFrameworkCore` ships a stable EF Core 11 release.
-- Runtime-aligned package versions are selected per target framework in `Directory.Build.props` (`DotNetPackageVersion`, `NpgsqlEntityFrameworkCorePackageVersion`).
+- Adopted Central Package Management: all package versions are declared in `Directory.Packages.props`; `PackageReference` items no longer carry versions. Runtime-aligned packages follow the target framework through `DotNetPackageVersion` and `NpgsqlEntityFrameworkCorePackageVersion`.
+- Aligned `OpenTelemetry.Extensions.Hosting` to 1.21.0 across all projects.
 - Updated .NET 10 dependencies to 10.0.16, Npgsql EF Core to 10.0.4, Microsoft.Data.SqlClient to 7.1.2 and Aspire.Hosting to 17.0.1; `Raycynix.Extensions.Serilog.Aspire` pins the patched `System.Text.Json`. This resolves known vulnerabilities (GHSA-47j5-f64q-w7xc, GHSA-fq9x-gv3c-8fxr, GHSA-jhxf-6qff-p2jg, GHSA-mr7c-36pq-2g89, GHSA-f7vh-h5g3-7jrh).
 - Tests run on both target frameworks; examples target `net11.0` (`Raycynix.Extensions.Email.Example` targets both).
 - `Raycynix.Extensions.Email.Smtp` is updated to the MailKit 5 request-based send API.

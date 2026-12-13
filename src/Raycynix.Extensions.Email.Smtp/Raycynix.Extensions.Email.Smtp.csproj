@@ -22,8 +22,8 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="MailKit" Version="5.1.0" />
-        <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="$(DotNetPackageVersion)" />
-        <PackageReference Include="System.Security.Cryptography.Pkcs" Version="$(DotNetPackageVersion)" />
+        <PackageReference Include="MailKit" />
+        <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" />
+        <PackageReference Include="System.Security.Cryptography.Pkcs" />
     </ItemGroup>
 </Project>

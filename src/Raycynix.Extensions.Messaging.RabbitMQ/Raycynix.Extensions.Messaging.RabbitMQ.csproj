@@ -15,9 +15,9 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="RabbitMQ.Client" Version="7.3.0" />
-        <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="$(DotNetPackageVersion)" />
-        <PackageReference Include="System.Threading.RateLimiting" Version="$(DotNetPackageVersion)" />
+        <PackageReference Include="RabbitMQ.Client" />
+        <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" />
+        <PackageReference Include="System.Threading.RateLimiting" />
     </ItemGroup>
 
     <ItemGroup>

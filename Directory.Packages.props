@@ -1,0 +1,99 @@
+<Project>
+    <!-- Central Package Management: versions live here, PackageReference items carry no Version. -->
+    <PropertyGroup>
+        <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+    </PropertyGroup>
+
+    <!--
+        Packages released together with the .NET runtime follow the target framework.
+        TargetFramework is a global property in each inner build, so it is available here.
+        Update these two blocks instead of the PackageVersion items below.
+    -->
+    <PropertyGroup Condition="'$(TargetFramework)' == 'net11.0'">
+        <DotNetPackageVersion>11.0.1</DotNetPackageVersion>
+        <NpgsqlEntityFrameworkCorePackageVersion>11.0.0</NpgsqlEntityFrameworkCorePackageVersion>
+    </PropertyGroup>
+
+    <PropertyGroup Condition="'$(TargetFramework)' != 'net11.0'">
+        <DotNetPackageVersion>10.0.16</DotNetPackageVersion>
+        <NpgsqlEntityFrameworkCorePackageVersion>10.0.4</NpgsqlEntityFrameworkCorePackageVersion>
+    </PropertyGroup>
+
+    <ItemGroup Label=".NET runtime-aligned packages">
+        <PackageVersion Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="$(DotNetPackageVersion)" />
+        <PackageVersion Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" Version="$(DotNetPackageVersion)" />
+        <PackageVersion Include="Microsoft.AspNetCore.TestHost" Version="$(DotNetPackageVersion)" />
+        <PackageVersion Include="Microsoft.Bcl.AsyncInterfaces" Version="$(DotNetPackageVersion)" />
+        <PackageVersion Include="Microsoft.Bcl.Cryptography" Version="$(DotNetPackageVersion)" />
+        <PackageVersion Include="Microsoft.EntityFrameworkCore" Version="$(DotNetPackageVersion)" />
+        <PackageVersion Include="Microsoft.EntityFrameworkCore.Relational" Version="$(DotNetPackageVersion)" />
+        <PackageVersion Include="Microsoft.EntityFrameworkCore.Sqlite" Version="$(DotNetPackageVersion)" />
+        <PackageVersion Include="Microsoft.EntityFrameworkCore.SqlServer" Version="$(DotNetPackageVersion)" />
+        <PackageVersion Include="Microsoft.Extensions.Configuration" Version="$(DotNetPackageVersion)" />
+        <PackageVersion Include="Microsoft.Extensions.Configuration.Abstractions" Version="$(DotNetPackageVersion)" />
+        <PackageVersion Include="Microsoft.Extensions.Configuration.Binder" Version="$(DotNetPackageVersion)" />
+        <PackageVersion Include="Microsoft.Extensions.Configuration.CommandLine" Version="$(DotNetPackageVersion)" />
+        <PackageVersion Include="Microsoft.Extensions.Configuration.EnvironmentVariables" Version="$(DotNetPackageVersion)" />
+        <PackageVersion Include="Microsoft.Extensions.Configuration.FileExtensions" Version="$(DotNetPackageVersion)" />
+        <PackageVersion Include="Microsoft.Extensions.Configuration.Json" Version="$(DotNetPackageVersion)" />
+        <PackageVersion Include="Microsoft.Extensions.Configuration.UserSecrets" Version="$(DotNetPackageVersion)" />
+        <PackageVersion Include="Microsoft.Extensions.DependencyInjection" Version="$(DotNetPackageVersion)" />
+        <PackageVersion Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="$(DotNetPackageVersion)" />
+        <PackageVersion Include="Microsoft.Extensions.Diagnostics" Version="$(DotNetPackageVersion)" />
+        <PackageVersion Include="Microsoft.Extensions.FileProviders.Physical" Version="$(DotNetPackageVersion)" />
+        <PackageVersion Include="Microsoft.Extensions.Hosting" Version="$(DotNetPackageVersion)" />
+        <PackageVersion Include="Microsoft.Extensions.Hosting.Abstractions" Version="$(DotNetPackageVersion)" />
+        <PackageVersion Include="Microsoft.Extensions.Http" Version="$(DotNetPackageVersion)" />
+        <PackageVersion Include="Microsoft.Extensions.Logging" Version="$(DotNetPackageVersion)" />
+        <PackageVersion Include="Microsoft.Extensions.Logging.Abstractions" Version="$(DotNetPackageVersion)" />
+        <PackageVersion Include="Microsoft.Extensions.Logging.Configuration" Version="$(DotNetPackageVersion)" />
+        <PackageVersion Include="Microsoft.Extensions.Options" Version="$(DotNetPackageVersion)" />
+        <PackageVersion Include="Microsoft.Extensions.Options.ConfigurationExtensions" Version="$(DotNetPackageVersion)" />
+        <PackageVersion Include="System.Configuration.ConfigurationManager" Version="$(DotNetPackageVersion)" />
+        <PackageVersion Include="System.Memory.Data" Version="$(DotNetPackageVersion)" />
+        <PackageVersion Include="System.Security.Cryptography.Pkcs" Version="$(DotNetPackageVersion)" />
+        <PackageVersion Include="System.Security.Cryptography.ProtectedData" Version="$(DotNetPackageVersion)" />
+        <PackageVersion Include="System.Security.Permissions" Version="$(DotNetPackageVersion)" />
+        <PackageVersion Include="System.Text.Json" Version="$(DotNetPackageVersion)" />
+        <PackageVersion Include="System.Threading.RateLimiting" Version="$(DotNetPackageVersion)" />
+        <PackageVersion Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="$(NpgsqlEntityFrameworkCorePackageVersion)" />
+    </ItemGroup>
+
+    <ItemGroup Label="Other packages">
+        <PackageVersion Include="Aspire.Hosting" Version="17.0.1" />
+        <PackageVersion Include="Azure.Core" Version="1.65.0" />
+        <PackageVersion Include="Azure.Identity" Version="1.21.0" />
+        <PackageVersion Include="Confluent.Kafka" Version="2.16.0" />
+        <PackageVersion Include="coverlet.MTP" Version="10.1.1" />
+        <PackageVersion Include="Elastic.Serilog.Sinks" Version="9.0.0" />
+        <PackageVersion Include="FluentAssertions" Version="8.11.0" />
+        <PackageVersion Include="Google.Protobuf" Version="3.37.0" />
+        <PackageVersion Include="Grpc.Net.Client" Version="2.85.0" />
+        <PackageVersion Include="MailKit" Version="5.1.0" />
+        <PackageVersion Include="Microsoft.ApplicationInsights" Version="3.2.0" />
+        <PackageVersion Include="Microsoft.Data.SqlClient" Version="8.0.0" />
+        <PackageVersion Include="Microsoft.Identity.Client" Version="4.93.0" />
+        <PackageVersion Include="Microsoft.Identity.Client.Extensions.Msal" Version="4.93.0" />
+        <PackageVersion Include="Microsoft.IdentityModel.Abstractions" Version="8.25.0" />
+        <PackageVersion Include="Microsoft.IdentityModel.JsonWebTokens" Version="8.25.0" />
+        <PackageVersion Include="Microsoft.IdentityModel.Protocols" Version="8.25.0" />
+        <PackageVersion Include="Microsoft.IdentityModel.Protocols.OpenIdConnect" Version="8.25.0" />
+        <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.11.0" />
+        <PackageVersion Include="MySql.EntityFrameworkCore" Version="10.0.12" />
+        <PackageVersion Include="Newtonsoft.Json" Version="13.0.4" />
+        <PackageVersion Include="OpenTelemetry" Version="1.21.0" />
+        <PackageVersion Include="OpenTelemetry.Api" Version="1.21.0" />
+        <PackageVersion Include="OpenTelemetry.Exporter.Prometheus.AspNetCore" Version="1.19.1-beta.1" />
+        <PackageVersion Include="OpenTelemetry.Extensions.Hosting" Version="1.21.0" />
+        <PackageVersion Include="OpenTelemetry.Instrumentation.AspNetCore" Version="1.21.0" />
+        <PackageVersion Include="RabbitMQ.Client" Version="7.3.0" />
+        <PackageVersion Include="Serilog" Version="4.4.2" />
+        <PackageVersion Include="Serilog.Extensions.Hosting" Version="10.0.0" />
+        <PackageVersion Include="Serilog.Settings.Configuration" Version="10.0.1" />
+        <PackageVersion Include="Serilog.Sinks.Console" Version="6.1.2" />
+        <PackageVersion Include="SQLitePCLRaw.bundle_e_sqlite3" Version="3.0.5" />
+        <PackageVersion Include="SQLitePCLRaw.core" Version="3.0.5" />
+        <PackageVersion Include="xunit.v3.mtp-v2" Version="4.0.4" />
+        <PackageVersion Include="ZstdSharp.Port" Version="0.9.1" />
+    </ItemGroup>
+</Project>
